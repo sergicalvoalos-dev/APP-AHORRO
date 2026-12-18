@@ -1,0 +1,42 @@
+{
+  "actualizado": "2026-12-18T23:57:14.822Z",
+  "fuente": "justETF",
+  "moneda": "EUR",
+  "precios": {
+    "IE00B5BMR087": {
+      "nombre": "Core S&P 500 USD (Acc)",
+      "precio": 738.47,
+      "fecha": "2026-12-18",
+      "mercado": "XETRA",
+      "cambioDia": 2.19
+    },
+    "IE000YYE6WK5": {
+      "nombre": "Defense USD (Acc)",
+      "precio": 55.59,
+      "fecha": "2026-12-18",
+      "mercado": "XETRA",
+      "cambioDia": 2.41
+    },
+    "IE00BG0J4C88": {
+      "nombre": "Digital Security USD (Acc)",
+      "precio": 13.61,
+      "fecha": "2026-12-18",
+      "mercado": "LSE",
+      "cambioDia": 4.53
+    },
+    "IE00B4ND3602": {
+      "nombre": "Physical Gold USD (Acc)",
+      "precio": 66.25,
+      "fecha": "2026-12-18",
+      "mercado": "XETRA",
+      "cambioDia": -0.42
+    },
+    "LU1437017350": {
+      "nombre": "Core MSCI Mercados Emergentes",
+      "precio": 95.12,
+      "fecha": "2026-12-18",
+      "mercado": "LSE",
+      "cambioDia": -0.11
+    }
+  }
+}
